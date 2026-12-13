@@ -16,6 +16,8 @@ The demo restores two temporary files. Both match. It then changes one file with
 
 For real samples, use two separate, stable local folders. Run without sudo. See the [limits and exit codes](skills/restore-check/SKILL.md) before you start. The script works offline and reports counts. An AI client may see commands and output. Keep the original backup and test the application separately.
 
+Moving scheduled jobs too? [Check which machine sent each report](guides/scheduled-reports.md). Ten deliveries can hide a duplicate and a missing report.
+
 ## Can I prepay the full term?
 
 [VPS Budget](skills/tovahub-vps-budget/SKILL.md) reads two public TovaHub endpoints. Ask a network-enabled agent with the skill installed:
