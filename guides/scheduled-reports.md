@@ -53,4 +53,4 @@ At **08:00 UTC**, the duplicate hides the gap. At **09:00**, every report arrive
 2. Disable the laptop test schedule and its automatic restart. Reboot the laptop and check a full cycle for stray sends. Then shut it down for another cycle.
 3. On your phone, open the test inbox after each delivery deadline. For each scheduled time, check every expected ID, its copy count and its sender. Hold the switch if anything is missing, duplicated, unexpected or from the laptop.
 
-Include every expected time in the check. If nothing arrived, enter an empty list for that time. Keep checking after the switch. If you also moved the disk, [compare the restored files](https://tovahub.com/skills/index.html#restore) separately. Matching files can't tell you which machine sent a report.
+Include every expected time in the check. If nothing arrived, enter an empty list for that time. Keep checking after the switch. If you also moved the disk, [compare the restored files](../skills/restore-check/SKILL.md) separately. Matching files can't tell you which machine sent a report.
